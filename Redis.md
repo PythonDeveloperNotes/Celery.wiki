@@ -5,4 +5,11 @@ $ redis-server
 $ brew services start redis
 $ brew services stop redis
 $ brew services restart redis
+
+$ redis-cli ping
+PONG
+
+$ redis-cli     
+127.0.0.1:6379> ping
+PONG
 ```
